@@ -1,0 +1,79 @@
+{
+  "title": "SayoDevice O3C - Media Controls",
+  "rules": [
+    {
+      "description": "SayoDevice: Remap c/x/z to media controls",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "c"
+          },
+          "to": [
+            {
+              "consumer_key_code": "play_or_pause"
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "vendor_id": 34953,
+                  "product_id": 9,
+                  "description": "SayoDevice O3C v1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "x"
+          },
+          "to": [
+            {
+              "consumer_key_code": "fastforward"
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "vendor_id": 34953,
+                  "product_id": 9,
+                  "description": "SayoDevice O3C v1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "z"
+          },
+          "to": [
+            {
+              "consumer_key_code": "rewind"
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "vendor_id": 34953,
+                  "product_id": 9,
+                  "description": "SayoDevice O3C v1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
