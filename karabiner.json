@@ -409,6 +409,77 @@
                         ]
                     },
                     {
+                        "description": "Knob in Shapr3D: CW/CCW=extrude (E), Press=confirm",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 9,
+                                                "vendor_id": 32905
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.shapr3d\\.shapr$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": { "consumer_key_code": "volume_increment" },
+                                "to": [{ "key_code": "e" }],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 9,
+                                                "vendor_id": 32905
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.shapr3d\\.shapr$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": { "consumer_key_code": "volume_decrement" },
+                                "to": [{ "key_code": "e" }],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "identifiers": [
+                                            {
+                                                "product_id": 9,
+                                                "vendor_id": 32905
+                                            }
+                                        ],
+                                        "type": "device_if"
+                                    },
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.shapr3d\\.shapr$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": { "consumer_key_code": "mute" },
+                                "to": [{ "key_code": "return_or_enter" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "Knob press in other apps: macOS fullscreen",
                         "manipulators": [
                             {
@@ -427,7 +498,8 @@
                                             "^com\\.google\\.Chrome$",
                                             "^com\\.apple\\.Safari$",
                                             "^com\\.brave\\.Browser$",
-                                            "^com\\.microsoft\\.edgemac$"
+                                            "^com\\.microsoft\\.edgemac$",
+                                            "^com\\.shapr3d\\.shapr$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
